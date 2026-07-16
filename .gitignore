@@ -1,0 +1,30 @@
+# Python virtual environment
+anomoly-kernel/
+.venv/
+venv/
+ENV/
+
+# Python cache and temporary files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Data and diagnostic files
+*.csv
+*.png
+*.json
+*.log
+
+# Workspace scratch files
+scratch/
+.agents/
+
+# Ignore all documentation files directly in doc/ and subdirectories
+/doc/*
+
+# Exclude doc/scripts/ from being ignored (keep the scripts archive)
+!/doc/scripts/
+!/doc/scripts/**
